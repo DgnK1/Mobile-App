@@ -1,0 +1,51 @@
+MDBoxLayout:
+    orientation: "vertical"
+    spacing: "20dp"
+    padding: "30dp"
+
+    MDLabel:
+        text: "Autonomous UAV"
+        halign: "center"
+
+    MDLabel:
+        text: "Create an account\nEnter your email to sign up for this app"
+        halign: "center"
+        theme_text_color: "Secondary"
+
+    MDTextField:
+        hint_text: "email@domain.com"
+        size_hint_x: 1
+        pos_hint: {"center_x": 0.5}
+
+    MDButton:
+        style: "filled"
+        pos_hint: {"center_x": 0.5}
+
+        MDButtonText:
+            text: "Continue"
+            #md_bg_color: 0, 0, 0, 1
+            text_color: 1, 1, 1, 1
+            
+
+    MDLabel:
+        text: "or"
+        halign: "center"
+        theme_text_color: "Secondary"
+
+    MDButton:
+        style: "outlined"
+        pos_hint: {"center_x": 0.5}
+
+        MDButtonText:
+            text: "Continue with Google"
+            icon: "google"
+            text_color: 0, 0, 0, 1
+
+    MDButton:
+        style: "outlined"
+        pos_hint: {"center_x": 0.5}
+
+        MDButtonText:
+            text: "Continue with Apple"
+            icon: "apple"
+            text_color: 0, 0, 0, 1
